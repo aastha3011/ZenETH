@@ -1,4 +1,4 @@
-# DeFi Platform
+## DeFi Platform
 
 A simplified **Decentralized Finance (DeFi)** platform that enables users to interact with blockchain-based financial services through an intuitive and user-friendly web interface.
 
