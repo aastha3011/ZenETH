@@ -6,7 +6,7 @@ A simplified **Decentralized Finance (DeFi)** platform that enables users to int
 
 ## Overview
 
-This application allows users to securely access financial features using their crypto wallet (e.g., MetaMask), eliminating the need for traditional authentication systems.
+This application allows users to securely access financial features using their crypto wallet (MetaMask), eliminating the need for traditional authentication systems.
 
 Users can:
 - Transfer ETH directly to other wallets  
